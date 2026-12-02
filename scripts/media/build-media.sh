@@ -47,7 +47,6 @@ work celebracao 960 "CRISTIANE - ANI 50 ANOS - FINAL .mov" 113 1280
 work dia-dos-pais 960 "ÁGAPE - DIA DOS PAIS (leg).mp4" 44 1280
 work clinica 540 "ALLIS - INSTITUCIONAL.mp4" 20 720
 work mansao 540 "FINAL - MANSÃO - GUARAPARI - SHOPPING  DO IMOVEL .mov" 38 720
-work tecnologia 540 "NPC VIDEO FINAL - v2.mov" 2 720
 work coworking 540 "SPACE22 - SALA 1 - FINAL .mov" 25 720
 work evento 540 "Evento - GIGANTES - ALLIS - 2 - v2.mov" 10 720
 work consultorio 540 "DR IGOR - NOVO ENDEREÇO - FINAL.mov" 12 720
@@ -56,7 +55,8 @@ work feira-inovacao 960 "NOPAPER-AFTERSP.mov" 3 1280
 work casa-condominio 540 "SANDRO - MANSÃO(alt).MP4" 22 720
 work imersao 960 "KICK COFFE - FINAL .mov" 37 1280
 work orla 540 "manuhvitorio (1).mp4" 2 720
-work encontro-mercado 960 "OMINIHEAD - BASE027 - HORIZONTAL - final.mov" 95 1280
 work antes-depois 540 "NPC - ANTES E DEPOIS.mp4" 14 720
 work feira-bastidores 540 "NOPAPER - SP .mov" 33 720
 work litoral 540 "manuhvitorio.mp4" 2 720
+work intelliway 960 "Intelliway Institucional - FINALIZADO  - v3.mov" 6 1280
+work agape-5-edicao 960 "MOMENTO AGAPE 5 EDIÇÃO - LEGENDAS .mov" 74 1280
