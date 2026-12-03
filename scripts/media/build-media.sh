@@ -18,9 +18,9 @@ full() { $ENC "$M/$1-full.mp4" --w $2 --kbps 2200 --fps 30 --audio --seg "$RAW/$
 # HERO — reel horizontal
 $ENC $M/hero/reel.mp4 --w 1600 --kbps 2400 --fps 25 --poster "$M/hero/reel.jpg@0.6" \
   --seg "$RAW/_gabriel.rec (1).mp4@65@5.25" \
-  --seg "$RAW/Intelliway Institucional - FINALIZADO  - v3.mov@80@5.25" \
-  --seg "$RAW/_gabriel.rec (1).mp4@71.8@5.25" \
-  --seg "$RAW/VARGAS - VIDEO INSTITUCIONAL - LEGENDAS  - final - v2.mov@36@5.25" \
+  --seg "$RAW/Intelliway Institucional - FINALIZADO  - v3.mov@6@5.25" \
+  --seg "$RAW/_gabriel.rec (1).mp4@70.8@5.25" \
+  --seg "$RAW/VARGAS - VIDEO INSTITUCIONAL - LEGENDAS  - final - v2.mov@3@5.25" \
   --seg "$RAW/CRISTIANE - ANI 50 ANOS - FINAL .mov@95@5.25" \
   --seg "$RAW/V2 - FINAL - MOMENTO AGAPE - SETEMBRO (LEGENDAS)alt.mp4@17@5.25" \
   --seg "$RAW/MOMENTO AGAPE 4 EDIÇÃO - LEGENDAS .mov@41@5.25" \
